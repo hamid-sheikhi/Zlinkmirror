@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">ZLink5 Mirror</string>
+    <string name="accessibility_desc">Allows TF790 touchscreen taps and drags to control your phone in ZLink5 Android Mirror mode.</string>
+    <string name="status_label">Status</string>
+    <string name="receiver_info_label">Receiver</string>
+    <string name="ip_hint">Receiver IP (e.g. 192.168.43.114)</string>
+    <string name="btn_scan">Auto Scan</string>
+    <string name="btn_connect">Connect</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="btn_neshan">Launch Neshan</string>
+    <string name="btn_touch_perm">Enable Reverse Touch</string>
+    <string name="btn_lang">فارسی</string>
+    <string name="label_resolution">Resolution</string>
+    <string name="label_fps">Frame Rate</string>
+    <string name="label_touch_mode">Touch Mapping</string>
+    <string name="switch_reconnect">Auto Reconnect</string>
+    <string name="log_title">Diagnostic Log</string>
+    <string name="btn_clear_log">Clear</string>
+    <string name="touch_enabled">Touch Control: ENABLED</string>
+    <string name="touch_disabled">Touch Control: DISABLED</string>
+    <string name="neshan_missing">Neshan app is not installed.</string>
+</resources>

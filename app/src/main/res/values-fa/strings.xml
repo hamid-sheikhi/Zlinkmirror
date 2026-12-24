@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">آینه‌سازی ZLink5</string>
+    <string name="accessibility_desc">اجازه می‌دهد لمس و درگ روی نمایشگر TF790 گوشی را در حالت Android Mirror کنترل کند.</string>
+    <string name="status_label">وضعیت اتصال</string>
+    <string name="receiver_info_label">اطلاعات گیرنده</string>
+    <string name="ip_hint">آی‌پی گیرنده (مثلاً 192.168.43.114)</string>
+    <string name="btn_scan">جستجوی خودکار</string>
+    <string name="btn_connect">اتصال</string>
+    <string name="btn_disconnect">قطع اتصال</string>
+    <string name="btn_neshan">اجرای نشان</string>
+    <string name="btn_touch_perm">فعال‌سازی لمس معکوس</string>
+    <string name="btn_lang">English</string>
+    <string name="label_resolution">رزولوشن ویدئو</string>
+    <string name="label_fps">نرخ فریم</string>
+    <string name="label_touch_mode">حالت نگاشت لمس</string>
+    <string name="switch_reconnect">اتصال مجدد خودکار</string>
+    <string name="log_title">لاگ تشخیصی</string>
+    <string name="btn_clear_log">پاک کردن</string>
+    <string name="touch_enabled">لمس معکوس: فعال</string>
+    <string name="touch_disabled">لمس معکوس: غیرفعال</string>
+    <string name="neshan_missing">برنامه نشان روی گوشی نصب نیست.</string>
+</resources>
